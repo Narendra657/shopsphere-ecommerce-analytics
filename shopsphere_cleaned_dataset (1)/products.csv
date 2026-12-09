@@ -1,0 +1,501 @@
+Product_ID,Product_Name,Category,Sub_Category,Brand,Cost_Price,Selling_Price
+P1000,Furniture Product 1,Home & Kitchen,Furniture,ReadMore,26624.93,36088.0
+P1001,Education Product 2,Books,Education,HomeEase,4699.35,5728.7
+P1002,Makeup Product 3,Beauty,Makeup,PrimeLife,13310.3,21218.69
+P1003,Non-Fiction Product 4,Books,Non-Fiction,FitMax,17417.43,28630.73
+P1004,Kids Product 5,Clothing,Kids,ReadMore,9838.67,12214.16
+P1005,Home Decor Product 6,Home & Kitchen,Home Decor,UrbanCart,21338.42,31763.94
+P1006,Haircare Product 7,Beauty,Haircare,TechPro,12792.19,15902.83
+P1007,Kids Product 8,Clothing,Kids,PrimeLife,23805.75,28472.51
+P1008,Headphones Product 9,Electronics,Headphones,HomeEase,29500.24,38775.6
+P1009,Furniture Product 10,Home & Kitchen,Furniture,Nova,1352.4,2114.56
+P1010,Haircare Product 11,Beauty,Haircare,ReadMore,2407.99,3326.43
+P1011,Home Decor Product 12,Home & Kitchen,Home Decor,FitMax,28867.95,44451.37
+P1012,Sportswear Product 13,Sports,Sportswear,FitMax,520.43,643.34
+P1013,Non-Fiction Product 14,Books,Non-Fiction,PrimeLife,24777.41,38948.66
+P1014,Appliances Product 15,Home & Kitchen,Appliances,PrimeLife,14848.46,18459.38
+P1015,Team Sports Product 16,Sports,Team Sports,StyleHub,10308.9,14931.82
+P1016,Kitchen Product 17,Home & Kitchen,Kitchen,FitMax,19405.72,25867.97
+P1017,Appliances Product 18,Home & Kitchen,Appliances,StyleHub,25033.19,29882.53
+P1018,Skincare Product 19,Beauty,Skincare,ReadMore,3331.93,4026.42
+P1019,Sportswear Product 20,Sports,Sportswear,TechPro,23235.76,27325.86
+P1020,Mobiles Product 21,Electronics,Mobiles,TechPro,26976.97,39029.16
+P1021,Kids Product 22,Clothing,Kids,Nova,1016.81,1189.92
+P1022,Haircare Product 23,Beauty,Haircare,TechPro,13218.32,18866.38
+P1023,Accessories Product 24,Electronics,Accessories,HomeEase,18354.49,25176.0
+P1024,Appliances Product 25,Home & Kitchen,Appliances,FitMax,22063.09,32221.76
+P1025,Furniture Product 26,Home & Kitchen,Furniture,StyleHub,16775.48,20411.31
+P1026,Outdoor Product 27,Sports,Outdoor,HomeEase,3118.93,4180.26
+P1027,Personal Care Product 28,Beauty,Personal Care,ReadMore,10441.09,14528.11
+P1028,Sportswear Product 29,Sports,Sportswear,TechPro,29876.31,47761.71
+P1029,Furniture Product 30,Home & Kitchen,Furniture,ReadMore,27594.97,36612.29
+P1030,Home Decor Product 31,Home & Kitchen,Home Decor,TechPro,10785.46,14515.24
+P1031,Kids Product 32,Clothing,Kids,FitMax,12819.35,15675.29
+P1032,Men Product 33,Clothing,Men,UrbanCart,8323.55,13673.33
+P1033,Furniture Product 34,Home & Kitchen,Furniture,Nova,4443.7,6228.69
+P1034,Education Product 35,Books,Education,HomeEase,29143.19,38940.64
+P1035,Haircare Product 36,Beauty,Haircare,UrbanCart,18121.3,26592.59
+P1036,Team Sports Product 37,Sports,Team Sports,StyleHub,29075.04,44679.88
+P1037,Fiction Product 38,Books,Fiction,HomeEase,29791.61,46420.67
+P1038,Team Sports Product 39,Sports,Team Sports,FitMax,27681.42,32328.28
+P1039,Headphones Product 40,Electronics,Headphones,FitMax,29801.82,35563.68
+P1040,Haircare Product 41,Beauty,Haircare,UrbanCart,20792.3,24717.17
+P1041,Team Sports Product 42,Sports,Team Sports,Nova,12647.14,20117.1
+P1042,Footwear Product 43,Clothing,Footwear,PrimeLife,556.09,754.03
+P1043,Team Sports Product 44,Sports,Team Sports,Nova,27367.12,41287.35
+P1044,Fiction Product 45,Books,Fiction,ReadMore,9950.02,15771.02
+P1045,Technology Product 46,Books,Technology,HomeEase,7446.52,10859.74
+P1046,Fitness Product 47,Sports,Fitness,ReadMore,23017.49,31594.9
+P1047,Footwear Product 48,Clothing,Footwear,StyleHub,596.5,702.39
+P1048,Mobiles Product 49,Electronics,Mobiles,StyleHub,14132.02,22507.24
+P1049,Kitchen Product 50,Home & Kitchen,Kitchen,PrimeLife,18973.66,30681.88
+P1050,Fiction Product 51,Books,Fiction,TechPro,2027.51,2715.2
+P1051,Footwear Product 52,Clothing,Footwear,HomeEase,14923.11,20678.72
+P1052,Skincare Product 53,Beauty,Skincare,PrimeLife,23600.96,38256.1
+P1053,Haircare Product 54,Beauty,Haircare,TechPro,14152.72,19295.75
+P1054,Team Sports Product 55,Sports,Team Sports,PrimeLife,10920.08,17070.05
+P1055,Sportswear Product 56,Sports,Sportswear,FitMax,13294.72,16235.93
+P1056,Headphones Product 57,Electronics,Headphones,HomeEase,4662.18,6787.04
+P1057,Outdoor Product 58,Sports,Outdoor,FitMax,9913.93,13032.17
+P1058,Non-Fiction Product 59,Books,Non-Fiction,ReadMore,8653.93,11754.77
+P1059,Kitchen Product 60,Home & Kitchen,Kitchen,ReadMore,20438.15,31214.46
+P1060,Appliances Product 61,Home & Kitchen,Appliances,Unknown,27379.17,44742.49
+P1061,Haircare Product 62,Beauty,Haircare,FitMax,17186.45,23567.82
+P1062,Technology Product 63,Books,Technology,UrbanCart,1391.86,2102.74
+P1063,Men Product 64,Clothing,Men,UrbanCart,10516.23,13077.11
+P1064,Makeup Product 65,Beauty,Makeup,FitMax,26695.17,40994.62
+P1065,Laptops Product 66,Electronics,Laptops,HomeEase,23002.86,36618.1
+P1066,Education Product 67,Books,Education,ReadMore,10361.54,13652.82
+P1067,Mobiles Product 68,Electronics,Mobiles,FitMax,4048.0,5018.67
+P1068,Non-Fiction Product 69,Books,Non-Fiction,FitMax,13956.64,18973.64
+P1069,Skincare Product 70,Beauty,Skincare,Nova,1511.24,2057.6
+P1070,Outdoor Product 71,Sports,Outdoor,HomeEase,2827.52,4289.16
+P1071,Kids Product 72,Clothing,Kids,ReadMore,16737.75,23305.15
+P1072,Haircare Product 73,Beauty,Haircare,Unknown,3635.08,4935.34
+P1073,Technology Product 74,Books,Technology,ReadMore,4804.4,6134.14
+P1074,Headphones Product 75,Electronics,Headphones,ReadMore,8885.23,12101.92
+P1075,Non-Fiction Product 76,Books,Non-Fiction,ReadMore,15491.9,23305.27
+P1076,Women Product 77,Clothing,Women,TechPro,14648.6,22981.24
+P1077,Personal Care Product 78,Beauty,Personal Care,TechPro,26574.09,33908.73
+P1078,Sportswear Product 79,Sports,Sportswear,PrimeLife,26961.9,35225.56
+P1079,Skincare Product 80,Beauty,Skincare,HomeEase,11174.51,17816.28
+P1080,Men Product 81,Clothing,Men,PrimeLife,1839.58,2881.88
+P1081,Fitness Product 82,Sports,Fitness,StyleHub,9525.21,11869.03
+P1082,Fitness Product 83,Sports,Fitness,StyleHub,18138.59,22532.98
+P1083,Women Product 84,Clothing,Women,ReadMore,21022.4,30889.51
+P1084,Outdoor Product 85,Sports,Outdoor,FitMax,8150.15,10902.44
+P1085,Women Product 86,Clothing,Women,UrbanCart,10127.76,16109.47
+P1086,Sportswear Product 87,Sports,Sportswear,ReadMore,12507.93,16252.97
+P1087,Laptops Product 88,Electronics,Laptops,HomeEase,10489.85,16778.98
+P1088,Outdoor Product 89,Sports,Outdoor,TechPro,20390.46,30428.12
+P1089,Haircare Product 90,Beauty,Haircare,Unknown,9174.96,15077.39
+P1090,Team Sports Product 91,Sports,Team Sports,PrimeLife,4242.53,6021.16
+P1091,Accessories Product 92,Electronics,Accessories,UrbanCart,27561.34,43523.21
+P1092,Women Product 93,Clothing,Women,Nova,26288.25,31658.46
+P1093,Women Product 94,Clothing,Women,UrbanCart,1245.73,1548.18
+P1094,Personal Care Product 95,Beauty,Personal Care,PrimeLife,3637.52,4918.8
+P1095,Women Product 96,Clothing,Women,FitMax,21543.9,25962.91
+P1096,Education Product 97,Books,Education,TechPro,9279.86,10897.47
+P1097,Appliances Product 98,Home & Kitchen,Appliances,PrimeLife,11237.3,17583.0
+P1098,Education Product 99,Books,Education,HomeEase,25347.59,39375.85
+P1099,Fiction Product 100,Books,Fiction,FitMax,8628.45,10457.69
+P1100,Footwear Product 101,Clothing,Footwear,FitMax,508.47,722.26
+P1101,Fiction Product 102,Books,Fiction,TechPro,20107.36,27027.29
+P1102,Headphones Product 103,Electronics,Headphones,FitMax,8176.79,9632.38
+P1103,Kitchen Product 104,Home & Kitchen,Kitchen,UrbanCart,23495.72,33279.63
+P1104,Footwear Product 105,Clothing,Footwear,ReadMore,4158.76,6721.87
+P1105,Furniture Product 106,Home & Kitchen,Furniture,HomeEase,23822.89,32140.78
+P1106,Women Product 107,Clothing,Women,Unknown,7645.7,12292.44
+P1107,Haircare Product 108,Beauty,Haircare,PrimeLife,4712.58,5674.01
+P1108,Non-Fiction Product 109,Books,Non-Fiction,HomeEase,29084.5,35270.47
+P1109,Laptops Product 110,Electronics,Laptops,HomeEase,4658.39,6082.56
+P1110,Non-Fiction Product 111,Books,Non-Fiction,Nova,3220.04,4396.6
+P1111,Sportswear Product 112,Sports,Sportswear,TechPro,24206.28,33010.48
+P1112,Appliances Product 113,Home & Kitchen,Appliances,PrimeLife,27625.79,44228.93
+P1113,Kitchen Product 114,Home & Kitchen,Kitchen,TechPro,6076.79,8588.94
+P1114,Home Decor Product 115,Home & Kitchen,Home Decor,HomeEase,4903.96,5984.84
+P1115,Men Product 116,Clothing,Men,Nova,15004.71,19317.6
+P1116,Laptops Product 117,Electronics,Laptops,HomeEase,669.05,904.95
+P1117,Home Decor Product 118,Home & Kitchen,Home Decor,StyleHub,15300.67,21820.8
+P1118,Outdoor Product 119,Sports,Outdoor,FitMax,2097.87,3314.03
+P1119,Laptops Product 120,Electronics,Laptops,Nova,12385.84,18452.68
+P1120,Fiction Product 121,Books,Fiction,PrimeLife,8064.7,9342.52
+P1121,Personal Care Product 122,Beauty,Personal Care,HomeEase,28798.6,47070.85
+P1122,Mobiles Product 123,Electronics,Mobiles,Nova,17464.3,23966.31
+P1123,Haircare Product 124,Beauty,Haircare,PrimeLife,26710.44,37710.6
+P1124,Fitness Product 125,Sports,Fitness,StyleHub,13749.74,18310.07
+P1125,Makeup Product 126,Beauty,Makeup,HomeEase,5761.32,8183.55
+P1126,Kitchen Product 127,Home & Kitchen,Kitchen,StyleHub,5722.52,7743.71
+P1127,Mobiles Product 128,Electronics,Mobiles,ReadMore,24307.05,39381.66
+P1128,Haircare Product 129,Beauty,Haircare,StyleHub,7009.4,8193.62
+P1129,Sportswear Product 130,Sports,Sportswear,TechPro,20208.84,33048.81
+P1130,Non-Fiction Product 131,Books,Non-Fiction,TechPro,3948.46,4662.47
+P1131,Team Sports Product 132,Sports,Team Sports,UrbanCart,27187.99,35257.19
+P1132,Appliances Product 133,Home & Kitchen,Appliances,TechPro,15734.54,20732.21
+P1133,Personal Care Product 134,Beauty,Personal Care,FitMax,23859.28,37265.03
+P1134,Haircare Product 135,Beauty,Haircare,ReadMore,15304.36,22898.69
+P1135,Mobiles Product 136,Electronics,Mobiles,HomeEase,27955.15,38449.45
+P1136,Skincare Product 137,Beauty,Skincare,StyleHub,21337.56,30008.58
+P1137,Kids Product 138,Clothing,Kids,ReadMore,5368.88,7083.13
+P1138,Accessories Product 139,Electronics,Accessories,UrbanCart,7026.69,10116.35
+P1139,Laptops Product 140,Electronics,Laptops,PrimeLife,26769.98,35009.08
+P1140,Home Decor Product 141,Home & Kitchen,Home Decor,PrimeLife,12072.1,18926.27
+P1141,Men Product 142,Clothing,Men,FitMax,6004.76,8311.56
+P1142,Fitness Product 143,Sports,Fitness,TechPro,6405.92,8703.53
+P1143,Headphones Product 144,Electronics,Headphones,HomeEase,11808.65,15457.97
+P1144,Outdoor Product 145,Sports,Outdoor,UrbanCart,21999.24,25770.32
+P1145,Headphones Product 146,Electronics,Headphones,StyleHub,9585.63,14682.02
+P1146,Mobiles Product 147,Electronics,Mobiles,StyleHub,7622.49,9201.57
+P1147,Accessories Product 148,Electronics,Accessories,StyleHub,18269.81,21217.52
+P1148,Women Product 149,Clothing,Women,Nova,22016.1,31883.27
+P1149,Mobiles Product 150,Electronics,Mobiles,ReadMore,17439.75,24124.71
+P1150,Kids Product 151,Clothing,Kids,TechPro,2702.91,4282.33
+P1151,Appliances Product 152,Home & Kitchen,Appliances,HomeEase,27627.98,41226.92
+P1152,Personal Care Product 153,Beauty,Personal Care,ReadMore,23753.83,28213.35
+P1153,Haircare Product 154,Beauty,Haircare,ReadMore,11974.24,17280.15
+P1154,Technology Product 155,Books,Technology,TechPro,4245.93,5223.59
+P1155,Headphones Product 156,Electronics,Headphones,UrbanCart,19605.47,22833.14
+P1156,Accessories Product 157,Electronics,Accessories,FitMax,8428.43,12014.71
+P1157,Haircare Product 158,Beauty,Haircare,HomeEase,16385.37,24902.09
+P1158,Footwear Product 159,Clothing,Footwear,ReadMore,3681.97,5671.66
+P1159,Skincare Product 160,Beauty,Skincare,FitMax,15348.4,22821.64
+P1160,Team Sports Product 161,Sports,Team Sports,Unknown,16122.94,22664.89
+P1161,Outdoor Product 162,Sports,Outdoor,TechPro,7631.73,9651.03
+P1162,Furniture Product 163,Home & Kitchen,Furniture,FitMax,17521.52,28113.26
+P1163,Women Product 164,Clothing,Women,FitMax,2288.77,3711.82
+P1164,Skincare Product 165,Beauty,Skincare,TechPro,20674.34,27456.62
+P1165,Home Decor Product 166,Home & Kitchen,Home Decor,StyleHub,6152.34,7457.94
+P1166,Technology Product 167,Books,Technology,FitMax,29948.33,35177.14
+P1167,Outdoor Product 168,Sports,Outdoor,FitMax,12649.82,17194.21
+P1168,Accessories Product 169,Electronics,Accessories,HomeEase,23549.78,30996.78
+P1169,Technology Product 170,Books,Technology,FitMax,10077.0,12257.07
+P1170,Technology Product 171,Books,Technology,ReadMore,11743.54,16459.77
+P1171,Appliances Product 172,Home & Kitchen,Appliances,FitMax,18278.86,22468.28
+P1172,Kitchen Product 173,Home & Kitchen,Kitchen,TechPro,20194.18,31729.62
+P1173,Headphones Product 174,Electronics,Headphones,ReadMore,14865.82,18645.41
+P1174,Non-Fiction Product 175,Books,Non-Fiction,TechPro,26646.59,39143.57
+P1175,Fitness Product 176,Sports,Fitness,StyleHub,20905.58,31788.05
+P1176,Fiction Product 177,Books,Fiction,TechPro,16072.21,22587.96
+P1177,Headphones Product 178,Electronics,Headphones,HomeEase,13663.85,21133.5
+P1178,Mobiles Product 179,Electronics,Mobiles,PrimeLife,28185.67,40587.13
+P1179,Laptops Product 180,Electronics,Laptops,FitMax,16473.98,27158.78
+P1180,Furniture Product 181,Home & Kitchen,Furniture,ReadMore,1679.5,2504.94
+P1181,Haircare Product 182,Beauty,Haircare,TechPro,22440.39,32119.68
+P1182,Education Product 183,Books,Education,PrimeLife,22322.31,31775.76
+P1183,Furniture Product 184,Home & Kitchen,Furniture,Nova,15193.38,19015.73
+P1184,Home Decor Product 185,Home & Kitchen,Home Decor,StyleHub,29720.25,38121.07
+P1185,Personal Care Product 186,Beauty,Personal Care,PrimeLife,25485.26,35826.15
+P1186,Headphones Product 187,Electronics,Headphones,ReadMore,27165.04,40720.07
+P1187,Team Sports Product 188,Sports,Team Sports,FitMax,2649.17,4070.63
+P1188,Personal Care Product 189,Beauty,Personal Care,TechPro,9523.14,12243.97
+P1189,Kids Product 190,Clothing,Kids,PrimeLife,27503.5,37212.84
+P1190,Home Decor Product 191,Home & Kitchen,Home Decor,PrimeLife,27577.76,40112.98
+P1191,Technology Product 192,Books,Technology,Nova,2718.73,3201.94
+P1192,Home Decor Product 193,Home & Kitchen,Home Decor,Nova,16109.59,18688.69
+P1193,Men Product 194,Clothing,Men,Nova,5780.65,8639.97
+P1194,Men Product 195,Clothing,Men,FitMax,19928.11,30549.38
+P1195,Makeup Product 196,Beauty,Makeup,PrimeLife,16256.33,19119.93
+P1196,Personal Care Product 197,Beauty,Personal Care,PrimeLife,22354.29,27272.67
+P1197,Men Product 198,Clothing,Men,StyleHub,533.8,643.22
+P1198,Fitness Product 199,Sports,Fitness,ReadMore,5911.41,9168.49
+P1199,Fitness Product 200,Sports,Fitness,Nova,18589.55,22685.83
+P1200,Personal Care Product 201,Beauty,Personal Care,ReadMore,6881.27,10027.46
+P1201,Education Product 202,Books,Education,UrbanCart,6859.05,8842.44
+P1202,Footwear Product 203,Clothing,Footwear,Nova,5195.77,8268.88
+P1203,Technology Product 204,Books,Technology,TechPro,11604.11,14036.08
+P1204,Non-Fiction Product 205,Books,Non-Fiction,PrimeLife,16707.55,20264.91
+P1205,Kids Product 206,Clothing,Kids,PrimeLife,10380.8,13110.84
+P1206,Non-Fiction Product 207,Books,Non-Fiction,ReadMore,19711.48,27482.06
+P1207,Appliances Product 208,Home & Kitchen,Appliances,StyleHub,28676.71,45260.54
+P1208,Education Product 209,Books,Education,PrimeLife,29803.59,40240.52
+P1209,Kids Product 210,Clothing,Kids,UrbanCart,26005.74,41385.61
+P1210,Makeup Product 211,Beauty,Makeup,FitMax,17552.74,21476.39
+P1211,Non-Fiction Product 212,Books,Non-Fiction,UrbanCart,14625.43,20248.49
+P1212,Fiction Product 213,Books,Fiction,UrbanCart,24841.52,36896.86
+P1213,Men Product 214,Clothing,Men,UrbanCart,9668.49,11971.19
+P1214,Education Product 215,Books,Education,ReadMore,15478.63,22517.69
+P1215,Accessories Product 216,Electronics,Accessories,StyleHub,19264.37,26664.79
+P1216,Accessories Product 217,Electronics,Accessories,FitMax,22310.07,31213.13
+P1217,Non-Fiction Product 218,Books,Non-Fiction,HomeEase,1015.43,1559.05
+P1218,Fiction Product 219,Books,Fiction,FitMax,12198.52,15960.49
+P1219,Furniture Product 220,Home & Kitchen,Furniture,Nova,21363.42,35053.2
+P1220,Fiction Product 221,Books,Fiction,Nova,2580.08,3855.18
+P1221,Sportswear Product 222,Sports,Sportswear,StyleHub,22886.19,37056.92
+P1222,Outdoor Product 223,Sports,Outdoor,HomeEase,17959.68,26465.87
+P1223,Kids Product 224,Clothing,Kids,Nova,15192.28,22640.71
+P1224,Mobiles Product 225,Electronics,Mobiles,HomeEase,13018.53,21271.55
+P1225,Technology Product 226,Books,Technology,HomeEase,22055.72,29006.22
+P1226,Kids Product 227,Clothing,Kids,TechPro,4895.11,5745.27
+P1227,Furniture Product 228,Home & Kitchen,Furniture,StyleHub,11700.54,15502.27
+P1228,Personal Care Product 229,Beauty,Personal Care,StyleHub,22516.32,29329.29
+P1229,Kids Product 230,Clothing,Kids,HomeEase,2684.12,3450.73
+P1230,Personal Care Product 231,Beauty,Personal Care,PrimeLife,3662.64,4534.09
+P1231,Haircare Product 232,Beauty,Haircare,StyleHub,465.43,691.98
+P1232,Outdoor Product 233,Sports,Outdoor,StyleHub,6541.37,9327.28
+P1233,Outdoor Product 234,Sports,Outdoor,StyleHub,16879.59,22134.44
+P1234,Fitness Product 235,Sports,Fitness,ReadMore,11454.38,17858.01
+P1235,Sportswear Product 236,Sports,Sportswear,FitMax,18241.03,21790.16
+P1236,Haircare Product 237,Beauty,Haircare,PrimeLife,13107.18,16331.39
+P1237,Skincare Product 238,Beauty,Skincare,PrimeLife,18517.48,30508.43
+P1238,Kitchen Product 239,Home & Kitchen,Kitchen,ReadMore,2792.29,4479.05
+P1239,Makeup Product 240,Beauty,Makeup,FitMax,26368.44,34055.85
+P1240,Kids Product 241,Clothing,Kids,TechPro,5895.39,7558.66
+P1241,Sportswear Product 242,Sports,Sportswear,StyleHub,28175.67,46387.36
+P1242,Footwear Product 243,Clothing,Footwear,FitMax,29097.34,36322.02
+P1243,Technology Product 244,Books,Technology,PrimeLife,24923.05,39785.36
+P1244,Appliances Product 245,Home & Kitchen,Appliances,ReadMore,16670.33,22413.52
+P1245,Personal Care Product 246,Beauty,Personal Care,Nova,13815.74,18484.04
+P1246,Education Product 247,Books,Education,PrimeLife,29659.43,47341.79
+P1247,Women Product 248,Clothing,Women,FitMax,14287.88,23250.79
+P1248,Sportswear Product 249,Sports,Sportswear,PrimeLife,24319.45,39552.46
+P1249,Personal Care Product 250,Beauty,Personal Care,HomeEase,9896.14,14263.42
+P1250,Mobiles Product 251,Electronics,Mobiles,PrimeLife,19289.81,31091.34
+P1251,Furniture Product 252,Home & Kitchen,Furniture,StyleHub,24034.72,35351.91
+P1252,Outdoor Product 253,Sports,Outdoor,ReadMore,19661.05,30850.69
+P1253,Accessories Product 254,Electronics,Accessories,PrimeLife,4792.04,5687.74
+P1254,Haircare Product 255,Beauty,Haircare,PrimeLife,2535.47,2916.49
+P1255,Education Product 256,Books,Education,ReadMore,27512.94,34848.8
+P1256,Fiction Product 257,Books,Fiction,StyleHub,12301.49,18148.23
+P1257,Laptops Product 258,Electronics,Laptops,HomeEase,8960.41,13061.15
+P1258,Home Decor Product 259,Home & Kitchen,Home Decor,HomeEase,13556.82,19226.49
+P1259,Fiction Product 260,Books,Fiction,Nova,12141.03,16878.44
+P1260,Accessories Product 261,Electronics,Accessories,TechPro,10552.9,16531.11
+P1261,Headphones Product 262,Electronics,Headphones,TechPro,25425.67,32311.25
+P1262,Sportswear Product 263,Sports,Sportswear,StyleHub,6673.67,9761.9
+P1263,Kitchen Product 264,Home & Kitchen,Kitchen,Nova,9655.18,14158.21
+P1264,Mobiles Product 265,Electronics,Mobiles,HomeEase,19667.08,23365.37
+P1265,Women Product 266,Clothing,Women,HomeEase,25533.33,30227.29
+P1266,Accessories Product 267,Electronics,Accessories,UrbanCart,5880.13,8342.13
+P1267,Accessories Product 268,Electronics,Accessories,Nova,25169.55,29217.31
+P1268,Technology Product 269,Books,Technology,Nova,12314.9,17149.18
+P1269,Haircare Product 270,Beauty,Haircare,UrbanCart,1660.45,2650.5
+P1270,Laptops Product 271,Electronics,Laptops,Unknown,747.44,1063.78
+P1271,Laptops Product 272,Electronics,Laptops,Nova,14721.46,17353.97
+P1272,Fitness Product 273,Sports,Fitness,UrbanCart,27398.89,37894.23
+P1273,Fiction Product 274,Books,Fiction,StyleHub,1139.03,1462.73
+P1274,Sportswear Product 275,Sports,Sportswear,Unknown,10245.57,13509.15
+P1275,Makeup Product 276,Beauty,Makeup,StyleHub,4385.27,7210.72
+P1276,Kids Product 277,Clothing,Kids,UrbanCart,18903.46,25998.56
+P1277,Non-Fiction Product 278,Books,Non-Fiction,ReadMore,19379.53,31183.52
+P1278,Non-Fiction Product 279,Books,Non-Fiction,StyleHub,16029.38,20149.61
+P1279,Men Product 280,Clothing,Men,ReadMore,9675.0,15417.8
+P1280,Skincare Product 281,Beauty,Skincare,PrimeLife,17222.57,28305.25
+P1281,Fiction Product 282,Books,Fiction,FitMax,25870.47,35588.3
+P1282,Kitchen Product 283,Home & Kitchen,Kitchen,ReadMore,4554.6,6316.21
+P1283,Education Product 284,Books,Education,Nova,25138.01,37005.04
+P1284,Kids Product 285,Clothing,Kids,TechPro,21651.68,33884.42
+P1285,Kitchen Product 286,Home & Kitchen,Kitchen,StyleHub,21262.73,34259.04
+P1286,Headphones Product 287,Electronics,Headphones,HomeEase,27090.3,42384.56
+P1287,Haircare Product 288,Beauty,Haircare,Nova,14077.8,22509.21
+P1288,Accessories Product 289,Electronics,Accessories,UrbanCart,9681.65,11833.03
+P1289,Skincare Product 290,Beauty,Skincare,Nova,7105.06,9588.13
+P1290,Team Sports Product 291,Sports,Team Sports,Nova,20580.8,30077.08
+P1291,Kids Product 292,Clothing,Kids,TechPro,23861.84,35229.84
+P1292,Laptops Product 293,Electronics,Laptops,ReadMore,22056.35,28504.03
+P1293,Education Product 294,Books,Education,UrbanCart,10783.51,13070.58
+P1294,Team Sports Product 295,Sports,Team Sports,PrimeLife,9325.08,13950.28
+P1295,Home Decor Product 296,Home & Kitchen,Home Decor,UrbanCart,1449.08,1956.58
+P1296,Footwear Product 297,Clothing,Footwear,UrbanCart,9765.06,14581.28
+P1297,Fiction Product 298,Books,Fiction,PrimeLife,2891.22,4219.95
+P1298,Personal Care Product 299,Beauty,Personal Care,ReadMore,2207.64,3493.01
+P1299,Fiction Product 300,Books,Fiction,HomeEase,1373.73,2184.44
+P1300,Mobiles Product 301,Electronics,Mobiles,ReadMore,13442.79,15864.95
+P1301,Appliances Product 302,Home & Kitchen,Appliances,FitMax,28718.98,45932.28
+P1302,Haircare Product 303,Beauty,Haircare,TechPro,4855.44,6832.26
+P1303,Sportswear Product 304,Sports,Sportswear,PrimeLife,1179.64,1548.73
+P1304,Team Sports Product 305,Sports,Team Sports,Unknown,13227.95,17585.98
+P1305,Footwear Product 306,Clothing,Footwear,FitMax,29661.4,41538.86
+P1306,Men Product 307,Clothing,Men,HomeEase,5810.98,7345.43
+P1307,Personal Care Product 308,Beauty,Personal Care,StyleHub,5211.31,8123.07
+P1308,Makeup Product 309,Beauty,Makeup,UrbanCart,23713.83,36170.67
+P1309,Men Product 310,Clothing,Men,TechPro,22263.41,34913.99
+P1310,Outdoor Product 311,Sports,Outdoor,UrbanCart,2424.98,3580.15
+P1311,Fiction Product 312,Books,Fiction,TechPro,2611.37,3963.99
+P1312,Makeup Product 313,Beauty,Makeup,ReadMore,20221.19,28196.41
+P1313,Laptops Product 314,Electronics,Laptops,UrbanCart,18479.84,27929.04
+P1314,Kids Product 315,Clothing,Kids,Unknown,25628.47,30462.92
+P1315,Home Decor Product 316,Home & Kitchen,Home Decor,Nova,15032.8,18720.92
+P1316,Personal Care Product 317,Beauty,Personal Care,StyleHub,18670.99,25764.04
+P1317,Team Sports Product 318,Sports,Team Sports,StyleHub,18685.24,25468.51
+P1318,Headphones Product 319,Electronics,Headphones,FitMax,20699.02,27574.91
+P1319,Non-Fiction Product 320,Books,Non-Fiction,TechPro,11037.46,16267.62
+P1320,Headphones Product 321,Electronics,Headphones,ReadMore,14439.26,17948.95
+P1321,Headphones Product 322,Electronics,Headphones,PrimeLife,26835.25,40581.08
+P1322,Laptops Product 323,Electronics,Laptops,StyleHub,15911.81,20594.39
+P1323,Skincare Product 324,Beauty,Skincare,TechPro,18332.25,21141.57
+P1324,Kitchen Product 325,Home & Kitchen,Kitchen,TechPro,25465.63,36097.11
+P1325,Sportswear Product 326,Sports,Sportswear,TechPro,11858.61,15230.2
+P1326,Non-Fiction Product 327,Books,Non-Fiction,Nova,2761.27,4080.95
+P1327,Skincare Product 328,Beauty,Skincare,ReadMore,6282.21,7878.14
+P1328,Skincare Product 329,Beauty,Skincare,FitMax,19670.22,27880.75
+P1329,Women Product 330,Clothing,Women,TechPro,20964.84,30368.6
+P1330,Makeup Product 331,Beauty,Makeup,Nova,22420.89,33303.16
+P1331,Technology Product 332,Books,Technology,UrbanCart,22662.9,28809.33
+P1332,Education Product 333,Books,Education,Nova,9309.12,11179.94
+P1333,Men Product 334,Clothing,Men,Nova,23258.58,32217.87
+P1334,Skincare Product 335,Beauty,Skincare,HomeEase,27612.02,44285.89
+P1335,Haircare Product 336,Beauty,Haircare,Nova,14919.09,18548.32
+P1336,Technology Product 337,Books,Technology,Nova,7112.64,10010.98
+P1337,Furniture Product 338,Home & Kitchen,Furniture,StyleHub,13677.23,21705.13
+P1338,Team Sports Product 339,Sports,Team Sports,Nova,5996.78,7396.95
+P1339,Personal Care Product 340,Beauty,Personal Care,TechPro,14545.95,17088.67
+P1340,Furniture Product 341,Home & Kitchen,Furniture,HomeEase,28276.5,38148.62
+P1341,Men Product 342,Clothing,Men,Nova,25829.57,42408.17
+P1342,Outdoor Product 343,Sports,Outdoor,StyleHub,11987.43,14452.14
+P1343,Makeup Product 344,Beauty,Makeup,StyleHub,2104.11,2819.91
+P1344,Fitness Product 345,Sports,Fitness,TechPro,3561.7,4614.32
+P1345,Mobiles Product 346,Electronics,Mobiles,UrbanCart,17154.37,25360.28
+P1346,Education Product 347,Books,Education,HomeEase,29003.46,41970.32
+P1347,Footwear Product 348,Clothing,Footwear,HomeEase,21231.02,25801.22
+P1348,Headphones Product 349,Electronics,Headphones,ReadMore,16646.14,23833.76
+P1349,Laptops Product 350,Electronics,Laptops,UrbanCart,17177.92,28320.95
+P1350,Accessories Product 351,Electronics,Accessories,UrbanCart,16457.34,24707.73
+P1351,Kids Product 352,Clothing,Kids,UrbanCart,16012.24,20604.42
+P1352,Kids Product 353,Clothing,Kids,TechPro,21972.62,30357.7
+P1353,Team Sports Product 354,Sports,Team Sports,FitMax,10205.93,14925.19
+P1354,Sportswear Product 355,Sports,Sportswear,PrimeLife,26464.45,31925.54
+P1355,Fitness Product 356,Sports,Fitness,TechPro,12306.31,14312.59
+P1356,Haircare Product 357,Beauty,Haircare,StyleHub,5092.07,6886.8
+P1357,Personal Care Product 358,Beauty,Personal Care,StyleHub,19946.4,24977.98
+P1358,Fitness Product 359,Sports,Fitness,UrbanCart,28185.04,43817.11
+P1359,Education Product 360,Books,Education,Nova,8262.3,11159.75
+P1360,Fitness Product 361,Sports,Fitness,UrbanCart,23259.59,29540.13
+P1361,Education Product 362,Books,Education,TechPro,1404.79,2297.1
+P1362,Fitness Product 363,Sports,Fitness,PrimeLife,11384.66,14806.25
+P1363,Technology Product 364,Books,Technology,TechPro,21561.66,29618.91
+P1364,Makeup Product 365,Beauty,Makeup,UrbanCart,16395.85,19119.17
+P1365,Furniture Product 366,Home & Kitchen,Furniture,FitMax,18548.24,27683.53
+P1366,Fiction Product 367,Books,Fiction,StyleHub,15880.54,21235.85
+P1367,Appliances Product 368,Home & Kitchen,Appliances,HomeEase,17661.29,28388.89
+P1368,Home Decor Product 369,Home & Kitchen,Home Decor,ReadMore,258.85,396.0
+P1369,Team Sports Product 370,Sports,Team Sports,ReadMore,4937.15,6392.07
+P1370,Furniture Product 371,Home & Kitchen,Furniture,TechPro,5440.5,8112.41
+P1371,Non-Fiction Product 372,Books,Non-Fiction,ReadMore,8665.12,12219.43
+P1372,Kids Product 373,Clothing,Kids,HomeEase,16526.7,19104.36
+P1373,Home Decor Product 374,Home & Kitchen,Home Decor,StyleHub,3709.46,5024.6
+P1374,Non-Fiction Product 375,Books,Non-Fiction,PrimeLife,13059.63,17751.99
+P1375,Education Product 376,Books,Education,TechPro,13925.65,22545.57
+P1376,Headphones Product 377,Electronics,Headphones,ReadMore,3116.58,4916.15
+P1377,Skincare Product 378,Beauty,Skincare,UrbanCart,19648.95,24282.4
+P1378,Kids Product 379,Clothing,Kids,Nova,12142.09,14393.89
+P1379,Laptops Product 380,Electronics,Laptops,StyleHub,27675.3,32531.96
+P1380,Skincare Product 381,Beauty,Skincare,TechPro,17300.82,20314.79
+P1381,Women Product 382,Clothing,Women,PrimeLife,23561.2,37965.28
+P1382,Men Product 383,Clothing,Men,HomeEase,18068.67,25937.37
+P1383,Footwear Product 384,Clothing,Footwear,FitMax,10288.61,14034.43
+P1384,Non-Fiction Product 385,Books,Non-Fiction,StyleHub,16269.05,24443.54
+P1385,Education Product 386,Books,Education,TechPro,23409.27,34423.0
+P1386,Furniture Product 387,Home & Kitchen,Furniture,ReadMore,6760.84,8066.58
+P1387,Makeup Product 388,Beauty,Makeup,FitMax,9495.53,12743.76
+P1388,Headphones Product 389,Electronics,Headphones,PrimeLife,29575.34,43692.77
+P1389,Furniture Product 390,Home & Kitchen,Furniture,FitMax,629.36,757.44
+P1390,Footwear Product 391,Clothing,Footwear,FitMax,20048.47,30061.05
+P1391,Education Product 392,Books,Education,ReadMore,19758.59,30079.38
+P1392,Haircare Product 393,Beauty,Haircare,Nova,11227.92,13454.92
+P1393,Headphones Product 394,Electronics,Headphones,PrimeLife,27339.62,36183.56
+P1394,Footwear Product 395,Clothing,Footwear,ReadMore,19335.85,22557.17
+P1395,Outdoor Product 396,Sports,Outdoor,StyleHub,3515.21,5145.89
+P1396,Headphones Product 397,Electronics,Headphones,StyleHub,19431.14,26586.53
+P1397,Appliances Product 398,Home & Kitchen,Appliances,StyleHub,10331.0,13203.57
+P1398,Kids Product 399,Clothing,Kids,Nova,8661.92,14011.03
+P1399,Team Sports Product 400,Sports,Team Sports,FitMax,18497.07,29321.17
+P1400,Kitchen Product 401,Home & Kitchen,Kitchen,UrbanCart,3798.69,5306.72
+P1401,Laptops Product 402,Electronics,Laptops,StyleHub,5467.26,8199.89
+P1402,Education Product 403,Books,Education,Nova,4360.33,6804.47
+P1403,Education Product 404,Books,Education,HomeEase,17548.72,26607.33
+P1404,Personal Care Product 405,Beauty,Personal Care,UrbanCart,11278.38,16802.96
+P1405,Technology Product 406,Books,Technology,ReadMore,27356.16,35252.83
+P1406,Fiction Product 407,Books,Fiction,FitMax,26059.62,40295.82
+P1407,Sportswear Product 408,Sports,Sportswear,TechPro,8308.37,10791.41
+P1408,Team Sports Product 409,Sports,Team Sports,TechPro,5579.14,6889.08
+P1409,Footwear Product 410,Clothing,Footwear,HomeEase,13653.37,16572.92
+P1410,Home Decor Product 411,Home & Kitchen,Home Decor,StyleHub,19024.83,25182.64
+P1411,Team Sports Product 412,Sports,Team Sports,HomeEase,26772.27,38504.68
+P1412,Team Sports Product 413,Sports,Team Sports,Nova,18186.59,23998.71
+P1413,Home Decor Product 414,Home & Kitchen,Home Decor,Nova,21699.43,33346.81
+P1414,Haircare Product 415,Beauty,Haircare,UrbanCart,16757.69,23410.72
+P1415,Accessories Product 416,Electronics,Accessories,UrbanCart,12110.73,14767.58
+P1416,Fitness Product 417,Sports,Fitness,Unknown,13835.26,16076.54
+P1417,Laptops Product 418,Electronics,Laptops,ReadMore,11859.03,16241.0
+P1418,Accessories Product 419,Electronics,Accessories,UrbanCart,5592.05,9153.74
+P1419,Outdoor Product 420,Sports,Outdoor,FitMax,1564.31,2508.56
+P1420,Non-Fiction Product 421,Books,Non-Fiction,UrbanCart,19594.3,27773.99
+P1421,Personal Care Product 422,Beauty,Personal Care,ReadMore,12658.89,18877.42
+P1422,Mobiles Product 423,Electronics,Mobiles,Nova,6817.64,7953.75
+P1423,Skincare Product 424,Beauty,Skincare,Nova,5537.42,8444.8
+P1424,Fitness Product 425,Sports,Fitness,Nova,12585.43,15310.2
+P1425,Fitness Product 426,Sports,Fitness,FitMax,1264.95,1771.1
+P1426,Fitness Product 427,Sports,Fitness,UrbanCart,8414.58,11349.93
+P1427,Technology Product 428,Books,Technology,TechPro,1375.83,1631.42
+P1428,Women Product 429,Clothing,Women,TechPro,11187.2,16365.74
+P1429,Men Product 430,Clothing,Men,UrbanCart,4049.13,6547.35
+P1430,Accessories Product 431,Electronics,Accessories,Unknown,7501.03,12125.47
+P1431,Sportswear Product 432,Sports,Sportswear,TechPro,10294.31,14846.93
+P1432,Furniture Product 433,Home & Kitchen,Furniture,HomeEase,7995.27,11496.2
+P1433,Skincare Product 434,Beauty,Skincare,PrimeLife,18644.67,21793.37
+P1434,Personal Care Product 435,Beauty,Personal Care,HomeEase,12802.16,14816.12
+P1435,Sportswear Product 436,Sports,Sportswear,Nova,29493.0,34534.28
+P1436,Kitchen Product 437,Home & Kitchen,Kitchen,UrbanCart,1318.1,1731.24
+P1437,Kids Product 438,Clothing,Kids,UrbanCart,4175.16,5336.51
+P1438,Mobiles Product 439,Electronics,Mobiles,PrimeLife,5303.32,6767.62
+P1439,Personal Care Product 440,Beauty,Personal Care,PrimeLife,20688.02,27276.41
+P1440,Women Product 441,Clothing,Women,UrbanCart,7892.84,11232.49
+P1441,Non-Fiction Product 442,Books,Non-Fiction,HomeEase,28081.42,45225.61
+P1442,Team Sports Product 443,Sports,Team Sports,TechPro,4314.09,5567.81
+P1443,Headphones Product 444,Electronics,Headphones,UrbanCart,24337.55,37234.98
+P1444,Haircare Product 445,Beauty,Haircare,Unknown,29414.5,47334.01
+P1445,Women Product 446,Clothing,Women,TechPro,5826.82,7346.13
+P1446,Sportswear Product 447,Sports,Sportswear,PrimeLife,16414.47,22878.2
+P1447,Furniture Product 448,Home & Kitchen,Furniture,ReadMore,26533.7,30582.91
+P1448,Fiction Product 449,Books,Fiction,ReadMore,12170.63,19591.83
+P1449,Fiction Product 450,Books,Fiction,ReadMore,25073.98,31061.89
+P1450,Laptops Product 451,Electronics,Laptops,HomeEase,10684.75,13570.94
+P1451,Mobiles Product 452,Electronics,Mobiles,StyleHub,15835.85,20835.17
+P1452,Fiction Product 453,Books,Fiction,PrimeLife,22363.96,31667.16
+P1453,Headphones Product 454,Electronics,Headphones,TechPro,15439.01,24106.04
+P1454,Women Product 455,Clothing,Women,PrimeLife,376.6,540.92
+P1455,Mobiles Product 456,Electronics,Mobiles,PrimeLife,22574.63,36856.04
+P1456,Makeup Product 457,Beauty,Makeup,StyleHub,21801.72,30855.14
+P1457,Team Sports Product 458,Sports,Team Sports,FitMax,14259.04,16833.78
+P1458,Footwear Product 459,Clothing,Footwear,Nova,25730.52,37416.23
+P1459,Kids Product 460,Clothing,Kids,ReadMore,29699.16,37241.05
+P1460,Mobiles Product 461,Electronics,Mobiles,HomeEase,25000.49,36526.77
+P1461,Education Product 462,Books,Education,ReadMore,3315.23,4481.69
+P1462,Fiction Product 463,Books,Fiction,StyleHub,19639.31,29063.26
+P1463,Education Product 464,Books,Education,FitMax,7716.05,12251.93
+P1464,Kids Product 465,Clothing,Kids,TechPro,2165.72,2954.87
+P1465,Personal Care Product 466,Beauty,Personal Care,StyleHub,16508.79,22137.23
+P1466,Women Product 467,Clothing,Women,PrimeLife,9393.21,10946.19
+P1467,Mobiles Product 468,Electronics,Mobiles,Nova,1208.77,1911.78
+P1468,Home Decor Product 469,Home & Kitchen,Home Decor,Unknown,4678.44,6706.43
+P1469,Women Product 470,Clothing,Women,UrbanCart,23942.96,31626.68
+P1470,Accessories Product 471,Electronics,Accessories,HomeEase,25254.67,38662.54
+P1471,Skincare Product 472,Beauty,Skincare,TechPro,29629.43,39420.25
+P1472,Accessories Product 473,Electronics,Accessories,UrbanCart,3964.32,4799.69
+P1473,Men Product 474,Clothing,Men,UrbanCart,16846.57,24668.77
+P1474,Education Product 475,Books,Education,TechPro,2923.06,3453.84
+P1475,Appliances Product 476,Home & Kitchen,Appliances,TechPro,28945.86,45959.61
+P1476,Team Sports Product 477,Sports,Team Sports,Nova,16647.16,24489.09
+P1477,Kitchen Product 478,Home & Kitchen,Kitchen,UrbanCart,2234.02,3190.96
+P1478,Furniture Product 479,Home & Kitchen,Furniture,StyleHub,26742.1,43964.12
+P1479,Fitness Product 480,Sports,Fitness,Unknown,17223.68,27308.27
+P1480,Footwear Product 481,Clothing,Footwear,FitMax,28540.58,44491.59
+P1481,Education Product 482,Books,Education,Nova,9919.16,14887.35
+P1482,Team Sports Product 483,Sports,Team Sports,ReadMore,11810.62,16369.15
+P1483,Skincare Product 484,Beauty,Skincare,Nova,1486.46,2112.39
+P1484,Mobiles Product 485,Electronics,Mobiles,FitMax,19961.87,27241.8
+P1485,Kids Product 486,Clothing,Kids,UrbanCart,21772.8,32667.22
+P1486,Appliances Product 487,Home & Kitchen,Appliances,TechPro,19716.37,27276.83
+P1487,Outdoor Product 488,Sports,Outdoor,StyleHub,28121.08,37132.98
+P1488,Accessories Product 489,Electronics,Accessories,StyleHub,28896.77,44936.7
+P1489,Education Product 490,Books,Education,TechPro,11403.27,16002.85
+P1490,Skincare Product 491,Beauty,Skincare,UrbanCart,11509.9,18464.9
+P1491,Kids Product 492,Clothing,Kids,HomeEase,27918.09,44774.69
+P1492,Women Product 493,Clothing,Women,StyleHub,3481.17,5197.07
+P1493,Footwear Product 494,Clothing,Footwear,UrbanCart,12771.28,20844.15
+P1494,Mobiles Product 495,Electronics,Mobiles,ReadMore,26839.11,43809.21
+P1495,Non-Fiction Product 496,Books,Non-Fiction,Unknown,23591.05,35352.86
+P1496,Furniture Product 497,Home & Kitchen,Furniture,FitMax,28995.05,35614.35
+P1497,Men Product 498,Clothing,Men,PrimeLife,9030.78,13024.67
+P1498,Home Decor Product 499,Home & Kitchen,Home Decor,UrbanCart,1829.66,2499.93
+P1499,Laptops Product 500,Electronics,Laptops,TechPro,19476.15,25580.17
